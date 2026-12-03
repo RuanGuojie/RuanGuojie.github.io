@@ -81,7 +81,7 @@ sections:
 
         <div class="research-stats">
           <div><p class="rs-num">6</p><p class="rs-label">Publications</p></div>
-          <div><p class="rs-num">182</p><p class="rs-label">Citations</p></div>
+          <div><p class="rs-num">187</p><p class="rs-label">Citations</p></div>
         </div>
     design:
       columns: '1'
@@ -114,7 +114,7 @@ sections:
       text: |
         <img src="/uploads/poster1.jpg"
           style="max-width: 100%; border-radius: 12px; margin-bottom: 1.5rem;">
-        <img src="/uploads/poster2_1.jpg"
+        <img src="/uploads/poster2.jpg"
           style="max-width: 100%; border-radius: 12px; margin-bottom: 1.5rem;">
           <img src="/uploads/poster2_2.jpg"
           style="max-width: 100%; border-radius: 12px; margin-bottom: 1.5rem;">
