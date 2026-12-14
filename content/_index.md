@@ -81,7 +81,7 @@ sections:
 
         <div class="research-stats">
           <div><p class="rs-num">6</p><p class="rs-label">Publications</p></div>
-          <div><p class="rs-num">187</p><p class="rs-label">Citations</p></div>
+          <div><p class="rs-num">189</p><p class="rs-label">Citations</p></div>
         </div>
     design:
       columns: '1'
